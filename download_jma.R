@@ -14,8 +14,8 @@ cat("Start:", format(now_utc, "%Y-%m-%d %H:%M:%S"), "\n", file = log_file, appen
 downloaded <- 0
 
 # --- ЧАСТЬ 1: Приземные карты (JCIasas, JCIspas) из list.json ---
-list_url <- paste0("https://jma.go.jp", "/bosai/weather_map/data/list.json")
-png_base <- paste0("https://jma.go.jp", "/bosai/weather_map/data/png/")
+list_url <- paste0("https://www.jma.go.jp", "/bosai/weather_map/data/list.json")
+png_base <- paste0("https://www.jma.go.jp", "/bosai/weather_map/data/png/")
 
 resp <- tryCatch(GET(list_url, user_agent(ua), timeout(15)), error = function(e) NULL)
 if (!is.null(resp) && status_code(resp) == 200) {
@@ -34,7 +34,7 @@ if (!is.null(resp) && status_code(resp) == 200) {
     if (!is.null(res) && status_code(res) == 200 && file.size(dest) > 0) {
       downloaded <- downloaded + 1
       cat("Downloaded PNG:", fname, "\n", file = log_file, append = TRUE)
-      Sys.sleep(0.2)
+      Sys.sleep(7)
     } else if (file.exists(dest)) {
       unlink(dest)
     }
@@ -42,7 +42,7 @@ if (!is.null(resp) && status_code(resp) == 200) {
 }
 
 # --- ЧАСТЬ 2: Высотные и прогностические карты (PDF с numericmap) ---
-nwp_base <- paste0("https://jma.go.jp", "/bosai/numericmap/data/nwpmap/")
+nwp_base <- paste0("https://www.jma.go.jp", "/bosai/numericmap/data/nwpmap/")
 
 nwp_files <- c(
   "feas50_00.pdf", "feas50_12.pdf",
