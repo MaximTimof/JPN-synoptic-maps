@@ -60,3 +60,13 @@ Downloaded PDF: 20261230_fupa302_12.pdf
 Downloaded PDF: 20261230_fupa502_00.pdf 
 Downloaded PDF: 20261230_fupa502_12.pdf 
 Total downloaded: 56 
+Start: 2026-12-30 21:45:12 
+Downloaded PNG: 20261230141230_0_Z__C_010000_20261230120000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261230200831_0_Z__C_010000_20261230180000_MET_CHT_JCIspas_JCP600x581_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261230143400_0_Z__C_010000_20261230120000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Downloaded PNG: 20261230203701_0_Z__C_010000_20261230180000_MET_CHT_JCIasas_JCP600x512_JRcolor_Tjmahp_image.png 
+Not found / skipped: feas50_00.pdf 
+Not found / skipped: feas502.pdf 
+Not found / skipped: feas504.pdf 
+Not found / skipped: feas507.pdf 
+Total downloaded: 4 
